@@ -1,4 +1,4 @@
-# 🚀 My First Simple SaaS Project
+# 📝 Project Overview
   
 This is my first self-built simple SaaS application, realtime Google calendar syncing system, integrating user authentication, calendar third-party API docking, and subscription payment capabilities. The whole project is a complete end-to-end small SaaS product developed for technical practice, protect time purpose.
   
@@ -18,14 +18,14 @@ This is my first self-built simple SaaS application, realtime Google calendar sy
 ![alt text](<screenshots/Screenshot 2026-07-08 085415.png>)
 ![alt text](<screenshots/Screenshot 2026-07-08 090731.png>)
 
-## 🛠️ Tech Stack
+## 🛠️ Technology Stack
 - **Next.js** ⚛️ – Full-stack React framework supporting App Router, server components, server actions, client components separation
 - **Shadcn UI** 🎨 – Headless lightweight UI component library, customizable styles, native Tailwind CSS integration, used for all page layout, form, button and card modules
 - **Supabase** 🐘 – Backend-as-a-Service platform, responsible for database storage, user email/OAuth login authentication, real-time data listening and file storage
 - **Google Calendar API** 📅 – Official Google open API, realize user calendar authorization binding, event creation, query, edit and synchronization logic
 - **Stripe** 💰 – Global subscription payment gateway, process user monthly recurring subscription checkout, payment status webhook callback and membership permission control
   
-## 🌟 Core Features & Client Interaction (Code-Derived Logic)
+## ✨ Core Features
 All interaction logic below is extracted and sorted according to the actual business code of the project:
 1. User identity system powered by Supabase
    - One-click Google account login + email account registration/login, automatic session persistence
@@ -43,7 +43,7 @@ All interaction logic below is extracted and sorted according to the actual busi
    - Global shared data managed through React Context to avoid redundant props layer-by-layer transmission
    - Real-time page data refresh after user operation such as adding calendar events, purchasing membership, deleting contacts
   
-## 📚 Key Technical Learnings From Building This Project
+## 📚 Key Learnings
 1. Standardized use of React Context and component state
    - Distinguish local component useState and global Context state application scenarios
    - Avoid over-reliance on Context leading to unnecessary full component re-render
@@ -55,7 +55,7 @@ All interaction logic below is extracted and sorted according to the actual busi
    - App Router native `redirect()`: Client component navigation, integrates Next routing cache and prefetch, internal page jump priority choice
    - `NextResponse.redirect()`: Only available in middleware / server actions / route handlers, server-side forced redirect, used for login interception, permission interception scenarios
   
-## 📈 Future Improvement Roadmap
+## 🚧 Improvements Plan
 1. Functional optimization: Custom dedicated event operation buttons
    - Add quick create, batch delete, share calendar event custom buttons on calendar panel
 2. UI compatibility: Deep mobile responsive adaptation
